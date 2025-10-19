@@ -1,0 +1,70 @@
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.register-card {
+  background-color: #f3e8ff;
+  padding: 40px;
+  border-radius: 20px;
+  width: 350px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.register-card h2 {
+  color: #240046;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.register-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid #c77dff;
+  background-color: #fff;
+}
+
+.radio-group {
+  margin: 15px 0;
+}
+
+.radio-label {
+  font-weight: 500;
+  color: #3c096c;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.radio-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50%;
+}
+
+.radio-options label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #5a189a;
+  font-size: 0.95rem;
+}
+
+.submit-btn {
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.submit-btn:hover {
+  background-color: #4b0082;
+}
